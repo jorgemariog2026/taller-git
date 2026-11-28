@@ -7,3 +7,4 @@ Calculadora sencilla en Python con las funciones sumar y restar.
 
 ## Ejecución
 python calculadora.py
+Editado desde GitHub.
